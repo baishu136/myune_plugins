@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "myune.port.salt-extend-online",
+      "name": "Salt Extend Online",
+      "version": "2.0.1",
+      "sdk": 1,
+      "minBuild": 486,
+      "summary": "多平台在线搜索、收藏、播放与队列管理",
+      "changes": "支持更多网易云移动分享链接、参数顺序及含空格的歌单编号。",
+      "bytes": 48529,
+      "sha256": "2de6ddd3d41988532505569b5b4ed1a61bf24d00f74870d8a84202e5d09e33d2"
+    },
+    {
+      "id": "myune.port.spw-lyrics",
+      "name": "SPW Lyrics",
+      "version": "2.0.1",
+      "sdk": 1,
+      "minBuild": 486,
+      "summary": "四平台歌词搜索、逐字优先匹配、手动绑定与时间偏移",
+      "changes": "合并重复候选，兼容缺少部分设置的旧版数据。",
+      "bytes": 14084,
+      "sha256": "3ffdafed4bfdb0141fbcc26387cc2349fb9809c70506b2213856ee24200aeed2"
+    }
+  ]
+}

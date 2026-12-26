@@ -1,0 +1,62 @@
+{
+  "id": "myune.port.salt-extend-online",
+  "name": "Salt Extend Online",
+  "version": "2.0.1",
+  "sdk": 1,
+  "features": [
+    "audio",
+    "audioFavorites",
+    "page",
+    "surfaces"
+  ],
+  "permissions": [
+    "audio.provide",
+    "network",
+    "storage",
+    "queue.write",
+    "ui.page",
+    "ui.modify"
+  ],
+  "networkDomains": [
+    "music.163.com",
+    "u.y.qq.com",
+    "c.y.qq.com",
+    "y.qq.com",
+    "music.api.hoilai.cn",
+    "www.kugou.com",
+    "api.bilibili.com",
+    "www.bilibili.com",
+    "search.bilibili.com",
+    "itunes.apple.com",
+    "music.apple.com"
+  ],
+  "coverDomains": [
+    "p1.music.126.net", "p2.music.126.net", "p3.music.126.net", "p4.music.126.net",
+    "y.gtimg.cn", "imge.kugou.com", "imgessl.kugou.com",
+    "i0.hdslb.com", "i1.hdslb.com", "i2.hdslb.com",
+    "is1-ssl.mzstatic.com", "is2-ssl.mzstatic.com", "is3-ssl.mzstatic.com",
+    "is4-ssl.mzstatic.com", "is5-ssl.mzstatic.com"
+  ],
+  "mediaDomains": [
+    "music.126.net",
+    "qqmusic.qq.com",
+    "kugou.com",
+    "bilivideo.com",
+    "bilivideo.cn",
+    "bilivideo.net"
+  ],
+  "audioSources": [
+    "网易云",
+    "QQ 音乐",
+    "酷狗",
+    "Bilibili",
+    "Apple Music",
+    "收藏"
+  ],
+  "surfaces": {
+    "library.search": "在线音乐",
+    "audio.options": "在线音乐偏好",
+    "settings.advanced": "在线音乐"
+  },
+  "favoriteSource": "收藏"
+}

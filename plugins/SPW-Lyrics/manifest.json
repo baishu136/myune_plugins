@@ -1,0 +1,29 @@
+{
+  "id": "myune.port.spw-lyrics",
+  "name": "SPW Lyrics",
+  "sdk": 1,
+  "version": "2.0.1",
+  "permissions": [
+    "lyrics.provide",
+    "network",
+    "playback.read",
+    "storage",
+    "ui.page",
+    "ui.modify"
+  ],
+  "features": [
+    "lyrics",
+    "page",
+    "surfaces"
+  ],
+  "networkDomains": [
+    "music.163.com",
+    "u.y.qq.com",
+    "c.y.qq.com",
+    "lyrics.kugou.com",
+    "lrclib.net"
+  ],
+  "surfaces": {
+    "lyrics.sources": "SPW Lyrics"
+  }
+}
